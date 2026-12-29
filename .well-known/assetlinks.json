@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.benitezmaria1296_hub.twa",
+    "sha256_cert_fingerprints": ["50:B0:97:7C:4A:B7:22:01:8F:18:76:08:1C:E5:04:86:DB:F2:EB:F0:D0:D0:04:E6:92:74:15:44:50:C9:8A:81"]
+  }
+}]
